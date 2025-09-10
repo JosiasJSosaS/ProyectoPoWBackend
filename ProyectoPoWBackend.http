@@ -1,0 +1,14 @@
+@ProyectoPoWBackend_HostAddress = https://localhost:7195
+
+GET {{ProyectoPoWBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{ProyectoPoWBackend_HostAddress}}/api/movies
+
+###
+
+GET {{ProyectoPoWBackend_HostAddress}}/api/externalmovies
+
+###
